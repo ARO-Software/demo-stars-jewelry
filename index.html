@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مجوهرات النجوم | STARS JEWELRY — العبدلي، عمّان</title>
+<meta name="description" content="مجوهرات النجوم — STARS JEWELRY. صالة عرض للذهب في العبدلي، عمّان: خواتم وأساور وسلاسل وأطقم. تواصل عبر واتساب.">
+<meta name="theme-color" content="#0B0906">
+<meta property="og:title" content="مجوهرات النجوم | STARS JEWELRY">
+<meta property="og:description" content="صالة عرض للذهب في العبدلي، عمّان.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Jost:wght@300;400;500&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150'%3E%3Cg fill='none' stroke='%23C9A24B' stroke-width='10' stroke-linejoin='round'%3E%3Cpath d='M10 55 L32 26 L66 14 L100 20 L134 14 L168 26 L190 55 L100 143 Z'/%3E%3C/g%3E%3C/svg%3E">
+<script>document.documentElement.className += ' js';</script>
+<style>
+/* ---------- tokens ---------- */
+:root{
+  --ink:#0B0906;
+  --ink-2:#100C08;
+  --panel:#171109;
+  --panel-2:#1F1710;
+  --espresso:#2C2118;
+  --gold:#C9A24B;
+  --gold-lt:#E9D19B;
+  --gold-dp:#8B6A26;
+  --cream:#F4EDE1;
+  --cream-2:#EAE0CE;
+  --sand:#C3B49A;
+  --muted:#A2937C;
+  --line:rgba(201,162,75,.22);
+  --line-soft:rgba(201,162,75,.12);
+  --shadow:0 24px 60px -30px rgba(0,0,0,.9);
+  --ff-ar:'Tajawal',system-ui,'Segoe UI',sans-serif;
+  --ff-dis:'Amiri',Georgia,serif;
+  --ff-lat:'Jost',system-ui,sans-serif;
+  --nav-h:68px;
+  --pad:clamp(20px,5.2vw,72px);
+  --maxw:1180px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 12px)}
+body{
+  margin:0;background:var(--ink);color:var(--cream);
+  font-family:var(--ff-ar);font-weight:400;font-size:clamp(15.5px,1.05rem,17px);
+  line-height:1.85;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,figure,ul{margin:0}
+ul{list-style:none;padding:0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:3px}
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--pad)}
+.num{unicode-bidi:isolate;margin-inline:.25em;font-variant-numeric:tabular-nums;font-family:var(--ff-lat)}
+
+/* ---------- logo mark ---------- */
+.mark{display:block;width:100%;height:100%;overflow:visible}
+.mark g{fill:none;stroke:var(--gold);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.mark .mk-shank{stroke:var(--gold-dp);stroke-width:4.4}
+.mark .mk-gem{stroke:var(--gold-lt)}
+.lat{unicode-bidi:isolate;margin-inline:.3em;font-family:var(--ff-lat);
+  font-weight:400;letter-spacing:.06em;font-size:.88em}
+.lockup{display:flex;align-items:center;gap:.62rem;min-height:44px}
+.lockup .mark-box{width:clamp(26px,7vw,32px);flex:none}
+.wm{display:flex;flex-direction:column;line-height:1;font-family:var(--ff-lat);color:var(--cream)}
+.wm b{font-weight:400;font-size:clamp(14px,3.6vw,16px);letter-spacing:.34em;margin-inline-end:-.34em}
+.wm i{font-style:normal;font-weight:300;font-size:clamp(7px,1.9vw,8.4px);letter-spacing:.44em;
+  margin-inline-end:-.44em;color:var(--gold);margin-top:.42em}
+
+/* ---------- header ---------- */
+.hdr{position:fixed;inset-block-start:0;inset-inline:0;z-index:60;
+  transition:background .4s ease, box-shadow .4s ease, backdrop-filter .4s ease}
+.hdr::after{content:"";position:absolute;inset-block-end:0;inset-inline:0;height:1px;
+  background:var(--line-soft);opacity:0;transition:opacity .4s ease}
+.hdr.is-stuck{background:rgba(11,9,6,.9);backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 10px 40px -24px #000}
+.hdr.is-stuck::after{opacity:1}
+.hdr .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  height:var(--nav-h);transition:height .4s ease}
+.hdr.is-stuck .bar{height:58px}
+.bar .nav{display:none}
+.bar .hdr-cta{display:none}
+.burger{width:46px;height:46px;margin-inline-end:-10px;display:grid;place-items:center;
+  background:none;border:0;cursor:pointer;color:var(--cream)}
+.burger span{display:block;width:22px;height:1.5px;background:currentColor;border-radius:2px;
+  transition:transform .35s cubic-bezier(.6,0,.2,1),opacity .25s ease}
+.burger span+span{margin-top:5px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+
+/* mobile overlay nav — driven by class only (never [hidden]) */
+.mobnav{position:fixed;inset:0;z-index:55;background:rgba(9,7,5,.97);
+  display:flex;flex-direction:column;justify-content:center;gap:.25rem;
+  padding:var(--nav-h) var(--pad) 3rem;
+  opacity:0;visibility:hidden;pointer-events:none;
+  transition:opacity .38s ease, visibility .38s ease}
+.mobnav.is-open{opacity:1;visibility:visible;pointer-events:auto}
+.mobnav a{display:flex;align-items:center;min-height:52px;font-size:1.32rem;font-weight:500;
+  border-bottom:1px solid var(--line-soft);transform:translateY(14px);opacity:0;
+  transition:transform .5s cubic-bezier(.2,.7,.3,1),opacity .5s ease,color .25s ease}
+.mobnav.is-open a{transform:none;opacity:1}
+.mobnav.is-open a:nth-child(1){transition-delay:.06s}
+.mobnav.is-open a:nth-child(2){transition-delay:.11s}
+.mobnav.is-open a:nth-child(3){transition-delay:.16s}
+.mobnav.is-open a:nth-child(4){transition-delay:.21s}
+.mobnav.is-open a:nth-child(5){transition-delay:.26s}
+.mobnav.is-open a:nth-child(6){transition-delay:.31s}
+.mobnav a:hover,.mobnav a:focus-visible{color:var(--gold-lt)}
+.mobnav .mn-foot{margin-top:2rem;display:flex;flex-direction:column;gap:.9rem;opacity:0;
+  transition:opacity .5s ease .36s}
+.mobnav.is-open .mn-foot{opacity:1}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  min-height:50px;padding:.7rem 1.5rem;border-radius:999px;font-family:var(--ff-ar);
+  font-weight:500;font-size:1rem;letter-spacing:.01em;border:1px solid transparent;cursor:pointer;
+  transition:transform .32s cubic-bezier(.2,.7,.3,1),box-shadow .32s ease,background .32s ease,color .32s ease,border-color .32s ease;
+  will-change:transform}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-gold{background:linear-gradient(135deg,var(--gold-lt),var(--gold) 52%,var(--gold-dp));
+  color:#1A1206;box-shadow:0 12px 34px -16px rgba(201,162,75,.75)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 20px 44px -18px rgba(201,162,75,.9)}
+.btn-ghost{border-color:var(--line);color:var(--cream);background:rgba(255,255,255,.02)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:var(--gold);color:var(--gold-lt)}
+.btn-dark{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.btn-dark:hover{transform:translateY(-2px);background:var(--espresso)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero-media{position:absolute;inset:0;z-index:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;
+  animation:heroZoom 2.4s cubic-bezier(.16,.8,.3,1) both}
+.hero-media::after{content:"";position:absolute;inset:0;
+  background:
+    linear-gradient(to top,rgba(8,6,4,.97) 0%,rgba(8,6,4,.9) 22%,rgba(8,6,4,.68) 44%,
+      rgba(8,6,4,.36) 70%,rgba(8,6,4,.6) 100%),
+    radial-gradient(120% 70% at 50% 100%,rgba(201,162,75,.16),transparent 62%)}
+.hero-in{position:relative;z-index:1;width:100%;padding-block:0 clamp(38px,10vw,86px);
+  padding-top:calc(var(--nav-h) + 24px)}
+.eyebrow{font-family:var(--ff-lat);font-weight:400;font-size:.72rem;letter-spacing:.36em;
+  margin-inline-end:-.36em;color:var(--gold);display:block}
+.hero h1{font-family:var(--ff-dis);font-weight:400;line-height:1.12;
+  font-size:clamp(2.3rem,12vw,5.6rem);margin-block:.34em .18em;color:var(--gold-lt);
+  filter:drop-shadow(0 3px 22px rgba(6,4,2,.85))}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .hero h1{background:linear-gradient(180deg,#FFF8EA 8%,var(--gold-lt) 52%,var(--gold-dp) 128%);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+}
+.hero .tag{font-family:var(--ff-dis);font-size:clamp(1.15rem,5.2vw,1.7rem);color:var(--sand);
+  line-height:1.5}
+.hero .lede{margin-top:1.05rem;max-width:44ch;color:#D8CDBA;font-weight:300;
+  font-size:clamp(.98rem,3.9vw,1.08rem);line-height:1.95}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.7rem}
+.hero-cta .btn{flex:1 1 auto;min-width:min(100%,190px)}
+.scrolldot{display:none}
+@keyframes heroZoom{from{transform:scale(1.1)}to{transform:scale(1)}}
+@keyframes riseIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.js .hero-in>*{animation:riseIn .95s cubic-bezier(.2,.7,.3,1) both}
+.js .hero-in>*:nth-child(1){animation-delay:.22s}
+.js .hero-in>*:nth-child(2){animation-delay:.34s}
+.js .hero-in>*:nth-child(3){animation-delay:.44s}
+.js .hero-in>*:nth-child(4){animation-delay:.54s}
+.js .hero-in>*:nth-child(5){animation-delay:.64s}
+
+/* ---------- rating strip ---------- */
+.strip{border-block:1px solid var(--line-soft);background:linear-gradient(180deg,var(--ink-2),var(--ink))}
+.strip .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.6rem;
+  padding-block:clamp(16px,4vw,22px)}
+.chip{display:inline-flex;align-items:center;gap:.35rem;font-size:.92rem;color:var(--sand);font-weight:300}
+.chip b{font-weight:500;color:var(--cream)}
+.chip .star{color:var(--gold);font-size:1rem;line-height:1}
+.chip.sep{position:relative}
+.chip.sep::before{content:"";position:absolute;inset-inline-start:-.8rem;inset-block:.35em;
+  width:1px;background:var(--line)}
+
+/* ---------- section furniture ---------- */
+section{position:relative}
+.sec{padding-block:clamp(58px,14vw,120px)}
+.kicker{display:flex;align-items:center;gap:.7rem;font-family:var(--ff-lat);font-size:.68rem;
+  letter-spacing:.34em;margin-inline-end:-.34em;color:var(--gold);margin-bottom:1rem}
+.kicker::after{content:"";height:1px;flex:1;max-width:74px;background:linear-gradient(to left,var(--gold),transparent)}
+h2.title{font-family:var(--ff-dis);font-weight:400;line-height:1.2;
+  font-size:clamp(1.95rem,8.6vw,3.35rem);color:var(--cream)}
+.sub{margin-top:.9rem;max-width:52ch;color:var(--muted);font-weight:300;line-height:1.95}
+
+/* ---------- about ---------- */
+.about{background:linear-gradient(180deg,var(--ink),var(--panel) 55%,var(--ink))}
+.about-grid{display:grid;gap:clamp(30px,7vw,60px);margin-top:clamp(26px,6vw,44px)}
+.about p+p{margin-top:1.1rem}
+.about .lead{font-family:var(--ff-dis);font-size:clamp(1.16rem,5vw,1.5rem);line-height:1.85;color:var(--cream)}
+.about .body{color:#C0B29B;font-weight:300}
+.buy{margin-top:1.6rem;display:inline-flex;align-items:center;gap:.7rem;padding:.85rem 1.25rem;
+  border:1px solid var(--line);border-radius:14px;background:rgba(201,162,75,.05);
+  font-size:.98rem;color:var(--cream)}
+.buy svg{width:18px;height:18px;color:var(--gold);flex:none}
+.shot{position:relative;border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+.shot::after{content:"";position:absolute;inset:0;border-radius:16px;
+  border:1px solid var(--line);pointer-events:none}
+.shot img{width:100%;transition:transform 1.1s cubic-bezier(.16,.8,.3,1)}
+.shot:hover img{transform:scale(1.05)}
+.shot figcaption{position:absolute;inset-block-end:0;inset-inline:0;padding:1.5rem 1.1rem .95rem;
+  font-size:.8rem;letter-spacing:.02em;color:#E3D8C4;
+  background:linear-gradient(to top,rgba(8,6,4,.9),transparent)}
+
+/* ---------- collections ---------- */
+.coll{background:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(10px,3vw,22px);
+  margin-top:clamp(28px,6vw,46px)}
+.card{position:relative;display:block;border-radius:14px;overflow:hidden;background:var(--panel);
+  border:1px solid var(--line-soft);
+  transition:transform .45s cubic-bezier(.2,.7,.3,1),border-color .45s ease,box-shadow .45s ease}
+.card:hover{transform:translateY(-5px);border-color:var(--line);box-shadow:var(--shadow)}
+.card .ph{aspect-ratio:4/5;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;
+  transition:transform 1.05s cubic-bezier(.16,.8,.3,1)}
+.card:hover .ph img{transform:scale(1.07)}
+.card .meta{padding:.85rem .9rem 1.05rem}
+.card h3{font-family:var(--ff-dis);font-size:clamp(1.02rem,4.4vw,1.25rem);font-weight:400;color:var(--cream)}
+.card p{margin-top:.28rem;font-size:.82rem;line-height:1.7;color:var(--muted);font-weight:300}
+
+/* ---------- gallery ---------- */
+.gal{background:linear-gradient(180deg,var(--ink),var(--panel-2))}
+.mosaic{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(10px,3vw,18px);
+  margin-top:clamp(28px,6vw,46px)}
+.tile{position:relative;overflow:hidden;border-radius:14px;border:1px solid var(--line-soft);background:#000}
+.tile img{width:100%;height:100%;object-fit:cover;
+  transition:transform 1.2s cubic-bezier(.16,.8,.3,1),opacity .6s ease}
+.tile:hover img{transform:scale(1.07)}
+.tile.wide{grid-column:span 2;aspect-ratio:16/7}
+.tile.tall{aspect-ratio:3/4}
+
+/* ---------- visit (cream band) ---------- */
+.visit{background:var(--cream);color:#241B12}
+.visit .kicker{color:var(--gold-dp)}
+.visit .kicker::after{background:linear-gradient(to left,var(--gold-dp),transparent)}
+.visit h2.title{color:#1E160E}
+.visit .sub{color:#6B5C48}
+.visit-grid{display:grid;gap:clamp(26px,6vw,46px);margin-top:clamp(26px,6vw,42px)}
+.hours{border-top:1px solid rgba(36,27,18,.16)}
+.hours li{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;
+  padding-block:.72rem;border-bottom:1px solid rgba(36,27,18,.11);font-size:.95rem}
+.hours .d{font-weight:500;color:#2A2016}
+.hours .t{color:#5E4F3D;font-weight:300;white-space:nowrap}
+.hours li.today{background:linear-gradient(to left,rgba(201,162,75,.16),transparent);
+  padding-inline:.6rem;border-radius:8px}
+.hours li.today .d::after{content:"اليوم";font-family:var(--ff-ar);font-size:.66rem;font-weight:500;
+  color:#6B5216;background:rgba(201,162,75,.3);border-radius:99px;padding:.12em .6em;
+  margin-inline-start:.5em;vertical-align:.12em}
+.addr{margin-top:1.6rem;font-size:.98rem;color:#3B2E20;line-height:2}
+.addr strong{display:block;font-weight:500;color:#1E160E;font-size:1.02rem}
+.map{border-radius:16px;overflow:hidden;border:1px solid rgba(36,27,18,.18);
+  box-shadow:0 22px 50px -34px rgba(36,27,18,.7);background:#DED3C0}
+.map iframe{display:block;width:100%;height:clamp(260px,62vw,380px);border:0;filter:saturate(.92)}
+.visit .btn-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+
+/* ---------- contact ---------- */
+.contact{background:radial-gradient(120% 90% at 50% 0%,#211809,var(--ink) 62%);text-align:center}
+.contact .kicker{justify-content:center}
+.contact .kicker::after{display:none}
+.contact .sub{margin-inline:auto;text-align:center}
+.contact .cta-row{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem;margin-top:1.9rem}
+.contact .cta-row .btn{min-width:min(100%,230px)}
+.reach{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 2rem;margin-top:2.2rem;
+  padding-top:1.7rem;border-top:1px solid var(--line-soft);font-size:.95rem;color:var(--muted);font-weight:300}
+.reach a{display:inline-flex;align-items:center;min-height:44px;gap:.45rem;color:var(--cream);
+  transition:color .3s ease}
+.reach a:hover{color:var(--gold-lt)}
+.reach svg{width:17px;height:17px;color:var(--gold);flex:none}
+
+/* ---------- footer ---------- */
+.ftr{background:#070504;border-top:1px solid var(--line-soft);
+  padding-block:clamp(34px,8vw,52px);font-size:.86rem;color:#8C7F6C;font-weight:300}
+.ftr .wrap{display:grid;gap:1.6rem}
+.ftr .brand{display:flex;flex-direction:column;gap:.6rem}
+.ftr .brand .ar{font-family:var(--ff-dis);font-size:1.15rem;color:var(--cream)}
+.ftr .links{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem}
+.ftr .links a{min-height:44px;display:inline-flex;align-items:center;transition:color .3s ease}
+.ftr .links a:hover{color:var(--gold-lt)}
+.credit{border-top:1px solid var(--line-soft);padding-top:1.3rem;display:flex;flex-wrap:wrap;
+  gap:.4rem 1.2rem;align-items:center;font-size:.83rem;text-transform:none;letter-spacing:normal}
+.credit a{color:var(--gold);transition:color .3s ease;
+  display:inline-flex;align-items:center;min-height:44px}
+.credit a:hover{color:var(--gold-lt)}
+.credit .aro{display:inline-flex;align-items:center;gap:.35em;min-height:44px}
+
+/* ---------- reveals ---------- */
+.js [data-reveal]{opacity:0;transform:translateY(26px);
+  transition:opacity .9s cubic-bezier(.2,.7,.3,1),transform .9s cubic-bezier(.2,.7,.3,1);
+  will-change:opacity,transform}
+.js [data-reveal].in{opacity:1;transform:none}
+.js [data-reveal][data-d="1"]{transition-delay:.09s}
+.js [data-reveal][data-d="2"]{transition-delay:.18s}
+.js [data-reveal][data-d="3"]{transition-delay:.27s}
+.js [data-reveal][data-d="4"]{transition-delay:.36s}
+
+/* ---------- breakpoints ---------- */
+@media (min-width:600px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .mosaic{grid-template-columns:repeat(3,1fr)}
+  .tile.wide{grid-column:span 3;aspect-ratio:21/8}
+  .hero-cta .btn{flex:0 0 auto;min-width:0}
+}
+@media (min-width:900px){
+  :root{--nav-h:82px}
+  .burger{display:none}
+  .mobnav{visibility:hidden!important;opacity:0!important;pointer-events:none!important}
+  .bar .nav{display:flex;align-items:center;gap:clamp(14px,2vw,30px)}
+  .nav a{position:relative;font-size:.94rem;font-weight:400;color:#D6CAB6;padding-block:.4rem;
+    display:inline-flex;align-items:center;min-height:44px;transition:color .3s ease}
+  .nav a::after{content:"";position:absolute;inset-block-end:.28rem;inset-inline-start:0;
+    height:1px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:right;
+    transition:transform .4s cubic-bezier(.2,.7,.3,1)}
+  .nav a:hover{color:var(--gold-lt)}
+  .nav a:hover::after{transform:scaleX(1)}
+  .bar .hdr-cta{display:inline-flex}
+  .hero{align-items:center}
+  /* text sits on the RTL right half -- darken that side, let the gold breathe on the left */
+  .hero-media::after{background:
+    linear-gradient(to right,rgba(8,6,4,.3) 0%,rgba(8,6,4,.5) 42%,rgba(8,6,4,.88) 78%,rgba(8,6,4,.92) 100%),
+    linear-gradient(to top,rgba(8,6,4,.8) 0%,rgba(8,6,4,.24) 42%,rgba(8,6,4,.5) 100%),
+    radial-gradient(90% 60% at 78% 55%,rgba(201,162,75,.12),transparent 70%)}
+  .hero-in{padding-block:clamp(90px,12vh,140px) clamp(70px,11vh,120px)}
+  .hero h1{font-size:clamp(3.6rem,7.4vw,6.2rem)}
+  .about-grid{grid-template-columns:1.08fr .92fr;align-items:center}
+  .cards{grid-template-columns:repeat(4,1fr)}
+  .visit-grid{grid-template-columns:.92fr 1.08fr;align-items:start}
+  .ftr .wrap{grid-template-columns:1fr auto;align-items:end}
+  .ftr .credit{grid-column:1/-1}
+  .scrolldot{display:block;position:absolute;inset-block-end:26px;inset-inline-start:var(--pad);
+    z-index:2;font-family:var(--ff-lat);font-size:.62rem;letter-spacing:.3em;color:var(--sand)}
+  .scrolldot i{display:block;width:1px;height:44px;background:linear-gradient(var(--gold),transparent);
+    margin:.7rem auto 0;animation:dropline 2.4s ease-in-out infinite}
+}
+@keyframes dropline{0%,100%{transform:scaleY(.35);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}}
+@media (min-width:1100px){
+  .about .lead{font-size:1.62rem}
+}
+
+/* ---------- reduced motion ---------- */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;
+    transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .js [data-reveal]{opacity:1!important;transform:none!important}
+  .js .hero-in>*{animation:none!important;opacity:1!important;transform:none!important}
+  .hero-media img{animation:none!important;transform:none!important}
+  .mobnav a{opacity:1;transform:none}
+  .scrolldot i{animation:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ======== HEADER ======== -->
+<header class="hdr" id="hdr">
+  <div class="wrap bar">
+    <a class="lockup" href="#top" aria-label="مجوهرات النجوم — الصفحة الرئيسية">
+      <span class="mark-box" aria-hidden="true">
+        <svg class="mark" viewBox="0 0 200 178" aria-hidden="true">
+          <g class="mk-shank">
+            <path d="M37,81 C22,106 14,138 14,170 L30,170 C30,140 38,114 51,96"/>
+            <path d="M163,81 C178,106 186,138 186,170 L170,170 C170,140 162,114 149,96"/>
+          </g>
+          <g class="mk-gem">
+            <path d="M10 55 L32 26 L66 14 L100 20 L134 14 L168 26 L190 55"/>
+            <path d="M10 55 L68 74 L100 82 L132 74 L190 55"/>
+            <path d="M32 26 L68 74"/><path d="M168 26 L132 74"/>
+            <path d="M32 26 L72 34"/><path d="M168 26 L128 34"/>
+            <path d="M66 14 L72 34"/><path d="M134 14 L128 34"/><path d="M100 20 L100 44"/>
+            <path d="M72 34 L100 44 L128 34"/>
+            <path d="M72 34 L68 74"/><path d="M128 34 L132 74"/>
+            <path d="M10 55 L100 143"/><path d="M190 55 L100 143"/>
+            <path d="M68 74 L100 143"/><path d="M132 74 L100 143"/>
+          </g>
+        </svg>
+      </span>
+      <span class="wm" dir="ltr"><b>STARS</b><i>JEWELRY</i></span>
+    </a>
+
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a href="#about">عن المعرض</a>
+      <a href="#collections">المجموعات</a>
+      <a href="#gallery">الصور</a>
+      <a href="#visit">الزيارة</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+
+    <a class="btn btn-gold hdr-cta" href="https://wa.me/962795543666" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.41-.56-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.35.99 2.51c.12.16 1.71 2.62 4.15 3.67.58.25 1.03.4 1.39.51.58.19 1.11.16 1.53.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+      واتساب
+    </a>
+
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="mobnav" aria-label="القائمة">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobnav" id="mobnav">
+  <a href="#about">عن المعرض</a>
+  <a href="#collections">المجموعات</a>
+  <a href="#gallery">الصور</a>
+  <a href="#visit">الزيارة</a>
+  <a href="#contact">تواصل</a>
+  <div class="mn-foot">
+    <a class="btn btn-gold" href="https://wa.me/962795543666" target="_blank" rel="noopener" style="border-bottom:0">
+      تواصل عبر واتساب
+    </a>
+    <a href="tel:+962795543666" style="border-bottom:0;font-size:1rem;color:#C3B49A">
+      هاتف<bdi dir="ltr" class="num">+962 7 9554 3666</bdi>
+    </a>
+  </div>
+</div>
+
+<main>
+<!-- ======== HERO ======== -->
+<section class="hero" id="top">
+  <div class="hero-media">
+    <picture>
+      <source media="(min-width:900px)" srcset="assets/hero-wide.jpg" width="1084" height="680">
+      <img src="assets/hero.jpg" width="680" height="1220" fetchpriority="high" decoding="async"
+           alt="صالة عرض مجوهرات النجوم في العبدلي: واجهات زجاجية مضاءة ومشربيات ذهبية وثريا كريستال">
+    </picture>
+  </div>
+  <div class="wrap hero-in">
+    <span class="eyebrow">العبدلي · عمّان</span>
+    <h1>مجوهرات النجوم</h1>
+    <p class="tag">ذهبٌ يُختار على مَهَل.</p>
+    <p class="lede">صالة عرضٍ في قلب العبدلي — خواتم وأساور وسلاسل وأطقم، معروضة قطعةً قطعة تحت ضوءٍ دافئ خلف واجهاتٍ من الزجاج والمشربية الذهبية.</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="https://wa.me/962795543666" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.41-.56-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.35.99 2.51c.12.16 1.71 2.62 4.15 3.67.58.25 1.03.4 1.39.51.58.19 1.11.16 1.53.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+        تواصل عبر واتساب
+      </a>
+      <a class="btn btn-ghost" href="https://maps.google.com/?cid=18314985351745771081&amp;g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        الاتجاهات
+      </a>
+    </div>
+  </div>
+  <div class="scrolldot" aria-hidden="true">SCROLL<i></i></div>
+</section>
+
+<!-- ======== RATING STRIP ======== -->
+<div class="strip">
+  <div class="wrap">
+    <span class="chip"><span class="star" aria-hidden="true">★</span><b><bdi dir="ltr" class="num">4.6</bdi></b> تقييم Google</span>
+    <span class="chip sep"><b><bdi dir="ltr" class="num">78</bdi></b> مراجعة</span>
+    <span class="chip sep">العبدلي، عمّان، الأردن</span>
+  </div>
+</div>
+
+<!-- ======== ABOUT ======== -->
+<section class="sec about" id="about">
+  <div class="wrap">
+    <span class="kicker" data-reveal>عن المعرض</span>
+    <h2 class="title" data-reveal data-d="1">حيث يبدأ البريق</h2>
+    <div class="about-grid">
+      <div>
+        <p class="lead" data-reveal data-d="1">«مجوهرات النجوم» — <span class="lat" dir="ltr">STARS JEWELRY</span> — صالة عرضٍ للذهب في العبدلي بعمّان.</p>
+        <p class="body" data-reveal data-d="2">خشبٌ داكن، ومشربياتٌ ذهبية مضاءة من خلفها، وثريا تنثر ضوءها الدافئ على واجهاتٍ زجاجية تمتدّ على طول الصالة. كل رفٍّ له إضاءته، وكل قطعةٍ لها مساحتها.</p>
+        <p class="body" data-reveal data-d="3">من الخاتم اليومي إلى طقم الزفاف الكامل، تُعرض القطع تحت ضوءٍ يُظهر تفاصيل الصياغة كما هي — بلا مبالغة، وبلا وعودٍ لا تُرى.</p>
+        <div class="buy" data-reveal data-d="4">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4.2 9.3h15.6L12 20.4 4.2 9.3Zm0 0 2.9-4.2h9.8l2.9 4.2M9 9.3 12 20.4l3-11.1"/></svg>
+          <span>كما نشتري الذهب — تفضّلوا بزيارة الصالة أو تواصلوا معنا.</span>
+        </div>
+      </div>
+      <figure class="shot" data-reveal data-d="2">
+        <img src="assets/storefront.jpg" width="796" height="465" loading="lazy" decoding="async"
+             alt="واجهة مجوهرات النجوم من الشارع: فترينة مضاءة مليئة بالأساور والغوايش الذهبية">
+        <figcaption>الواجهة — العبدلي، عمّان</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ======== COLLECTIONS ======== -->
+<section class="sec coll" id="collections">
+  <div class="wrap">
+    <span class="kicker" data-reveal>المجموعات</span>
+    <h2 class="title" data-reveal data-d="1">ما تجدونه في الصالة</h2>
+    <p class="sub" data-reveal data-d="2">مجموعاتٌ معروضة اليوم داخل المعرض. للسؤال عن قطعةٍ بعينها أو طلب صورٍ إضافية، راسلونا على واتساب.</p>
+    <div class="cards">
+      <article class="card" data-reveal data-d="1">
+        <div class="ph"><img src="assets/ring-filigree.jpg" width="820" height="1150" loading="lazy" decoding="async" alt="خاتم ذهبي مشغول بزخرفة الفيليغري داخل علبة عرض سوداء"></div>
+        <div class="meta"><h3>الخواتم</h3><p>خواتم مشغولة بالنقش والزخرفة المفرّغة.</p></div>
+      </article>
+      <article class="card" data-reveal data-d="2">
+        <div class="ph"><img src="assets/ring-coin.jpg" width="720" height="945" loading="lazy" decoding="async" alt="خاتم ذهبي يتوسطه نقش على شكل ليرة داخل إطار من الحبل الذهبي"></div>
+        <div class="meta"><h3>خواتم الليرة</h3><p>الليرة الذهبية بإطارٍ مجدول.</p></div>
+      </article>
+      <article class="card" data-reveal data-d="3">
+        <div class="ph"><img src="assets/detail-chains.jpg" width="485" height="440" loading="lazy" decoding="async" alt="واجهة زجاجية مضاءة تعرض صفوفًا من السلاسل والأساور الذهبية"></div>
+        <div class="meta"><h3>الأساور والسلاسل</h3><p>غوايش وأساور وسلاسل بمقاساتٍ متعددة.</p></div>
+      </article>
+      <article class="card" data-reveal data-d="4">
+        <div class="ph"><img src="assets/detail-cabinet.jpg" width="380" height="480" loading="lazy" decoding="async" alt="خزانة عرض مضاءة تحمل أطقمًا وقلائد ذهبية على قواعد سوداء"></div>
+        <div class="meta"><h3>الأطقم والقلائد</h3><p>أطقم كاملة وقلائد للمناسبات والزفاف.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======== GALLERY ======== -->
+<section class="sec gal" id="gallery">
+  <div class="wrap">
+    <span class="kicker" data-reveal>الصور</span>
+    <h2 class="title" data-reveal data-d="1">جولة في المعرض</h2>
+    <div class="mosaic">
+      <figure class="tile wide" data-reveal data-d="1">
+        <img src="assets/detail-counter.jpg" width="860" height="350" loading="lazy" decoding="async"
+             alt="طاولة العرض الزجاجية الممتدة وعليها صواني من القطع الذهبية">
+      </figure>
+      <figure class="tile tall" data-reveal data-d="2">
+        <img src="assets/hero.jpg" width="680" height="1220" loading="lazy" decoding="async"
+             alt="داخل الصالة: مشربيات ذهبية مضاءة وواجهات عرض على الجانبين">
+      </figure>
+      <figure class="tile tall" data-reveal data-d="3">
+        <img src="assets/detail-sconce.jpg" width="350" height="480" loading="lazy" decoding="async"
+             alt="إضاءة جدارية على شكل أغصان كريستالية فوق لوح حجري فاتح">
+      </figure>
+      <figure class="tile tall" data-reveal data-d="4">
+        <img src="assets/detail-cabinet.jpg" width="380" height="480" loading="lazy" decoding="async"
+             alt="خزانة زجاجية مضاءة تعرض القلائد الذهبية على قواعد سوداء">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ======== VISIT ======== -->
+<section class="sec visit" id="visit">
+  <div class="wrap">
+    <span class="kicker" data-reveal>الزيارة</span>
+    <h2 class="title" data-reveal data-d="1">أوقات العمل والموقع</h2>
+    <p class="sub" data-reveal data-d="2">نستقبلكم في الصالة طوال أيام الأسبوع.</p>
+    <div class="visit-grid">
+      <div data-reveal data-d="1">
+        <ul class="hours" id="hours">
+          <li data-day="0"><span class="d">الأحد</span><span class="t"><bdi dir="ltr" class="num">12:00</bdi>ظهرًا – <bdi dir="ltr" class="num">10:00</bdi>مساءً</span></li>
+          <li data-day="1"><span class="d">الاثنين</span><span class="t"><bdi dir="ltr" class="num">12:00</bdi>ظهرًا – <bdi dir="ltr" class="num">10:00</bdi>مساءً</span></li>
+          <li data-day="2"><span class="d">الثلاثاء</span><span class="t"><bdi dir="ltr" class="num">12:00</bdi>ظهرًا – <bdi dir="ltr" class="num">10:00</bdi>مساءً</span></li>
+          <li data-day="3"><span class="d">الأربعاء</span><span class="t"><bdi dir="ltr" class="num">12:00</bdi>ظهرًا – <bdi dir="ltr" class="num">10:00</bdi>مساءً</span></li>
+          <li data-day="4"><span class="d">الخميس</span><span class="t"><bdi dir="ltr" class="num">12:00</bdi>ظهرًا – <bdi dir="ltr" class="num">10:00</bdi>مساءً</span></li>
+          <li data-day="5"><span class="d">الجمعة</span><span class="t"><bdi dir="ltr" class="num">4:00</bdi>عصرًا – <bdi dir="ltr" class="num">10:00</bdi>مساءً</span></li>
+          <li data-day="6"><span class="d">السبت</span><span class="t"><bdi dir="ltr" class="num">12:00</bdi>ظهرًا – <bdi dir="ltr" class="num">10:00</bdi>مساءً</span></li>
+        </ul>
+        <div class="addr">
+          <strong>العبدلي، عمّان، الأردن</strong>
+          <span>هاتف<bdi dir="ltr" class="num">+962 7 9554 3666</bdi></span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-dark" href="https://maps.google.com/?cid=18314985351745771081&amp;g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            الاتجاهات على الخريطة
+          </a>
+          <a class="btn btn-dark" href="tel:+962795543666">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6.4 3.5h3l1.5 3.8-2 1.4a12.4 12.4 0 0 0 5.4 5.4l1.4-2 3.8 1.5v3a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 4.4 5.7a2 2 0 0 1 2-2.2Z"/></svg>
+            اتصال
+          </a>
+        </div>
+      </div>
+      <div class="map" data-reveal data-d="2">
+        <iframe src="https://maps.google.com/maps?q=31.9687907,35.915963399999995&amp;z=17&amp;hl=ar&amp;output=embed"
+                title="موقع مجوهرات النجوم على خرائط Google" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======== CONTACT ======== -->
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <span class="kicker" data-reveal>تواصل</span>
+    <h2 class="title" data-reveal data-d="1">سؤال عن قطعة؟ راسلونا</h2>
+    <p class="sub" data-reveal data-d="2">أرسلوا لنا رسالة على واتساب — صورة القطعة التي تبحثون عنها، أو المقاس، أو موعد زيارةٍ للصالة.</p>
+    <div class="cta-row" data-reveal data-d="3">
+      <a class="btn btn-gold" href="https://wa.me/962795543666" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.41-.56-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.35.99 2.51c.12.16 1.71 2.62 4.15 3.67.58.25 1.03.4 1.39.51.58.19 1.11.16 1.53.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+        تواصل عبر واتساب
+      </a>
+      <a class="btn btn-ghost" href="tel:+962795543666">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6.4 3.5h3l1.5 3.8-2 1.4a12.4 12.4 0 0 0 5.4 5.4l1.4-2 3.8 1.5v3a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 4.4 5.7a2 2 0 0 1 2-2.2Z"/></svg>
+        اتصال هاتفي
+      </a>
+    </div>
+    <div class="reach" data-reveal data-d="4">
+      <a href="tel:+962795543666">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6.4 3.5h3l1.5 3.8-2 1.4a12.4 12.4 0 0 0 5.4 5.4l1.4-2 3.8 1.5v3a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 4.4 5.7a2 2 0 0 1 2-2.2Z"/></svg>
+        <bdi dir="ltr" class="num">+962 7 9554 3666</bdi>
+      </a>
+      <a href="https://m.facebook.com/Stars.Jewllery" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6c-.29-.04-1.27-.13-2.41-.13-2.39 0-4.02 1.46-4.02 4.13V9.9H7.5V13h2.77v8h3.23Z"/></svg>
+        صفحتنا على فيسبوك
+      </a>
+      <a href="https://maps.google.com/?cid=18314985351745771081&amp;g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        العبدلي، عمّان
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ======== FOOTER ======== -->
+<footer class="ftr">
+  <div class="wrap">
+    <div class="brand">
+      <span class="lockup" style="pointer-events:none">
+        <span class="mark-box" aria-hidden="true">
+          <svg class="mark" viewBox="0 0 200 178" aria-hidden="true">
+          <g class="mk-shank">
+            <path d="M37,81 C22,106 14,138 14,170 L30,170 C30,140 38,114 51,96"/>
+            <path d="M163,81 C178,106 186,138 186,170 L170,170 C170,140 162,114 149,96"/>
+          </g>
+          <g class="mk-gem">
+            <path d="M10 55 L32 26 L66 14 L100 20 L134 14 L168 26 L190 55"/>
+            <path d="M10 55 L68 74 L100 82 L132 74 L190 55"/>
+            <path d="M32 26 L68 74"/><path d="M168 26 L132 74"/>
+            <path d="M32 26 L72 34"/><path d="M168 26 L128 34"/>
+            <path d="M66 14 L72 34"/><path d="M134 14 L128 34"/><path d="M100 20 L100 44"/>
+            <path d="M72 34 L100 44 L128 34"/>
+            <path d="M72 34 L68 74"/><path d="M128 34 L132 74"/>
+            <path d="M10 55 L100 143"/><path d="M190 55 L100 143"/>
+            <path d="M68 74 L100 143"/><path d="M132 74 L100 143"/>
+          </g>
+        </svg>
+        </span>
+        <span class="wm" dir="ltr"><b>STARS</b><i>JEWELRY</i></span>
+      </span>
+      <span class="ar">مجوهرات النجوم</span>
+      <span>العبدلي، عمّان، الأردن · هاتف<bdi dir="ltr" class="num">+962 7 9554 3666</bdi></span>
+    </div>
+    <nav class="links" aria-label="روابط سريعة">
+      <a href="#about">عن المعرض</a>
+      <a href="#collections">المجموعات</a>
+      <a href="#gallery">الصور</a>
+      <a href="#visit">الزيارة</a>
+      <a href="https://wa.me/962795543666" target="_blank" rel="noopener">واتساب</a>
+      <a href="https://m.facebook.com/Stars.Jewllery" target="_blank" rel="noopener">فيسبوك</a>
+    </nav>
+    <div class="credit">
+      <span class="aro"><a href="https://www.aro.solutions" target="_blank" rel="noopener">Demo by ARO Solutions</a></span>
+      <span class="aro">من أعمالنا: <a href="https://khalilijewellery.com" target="_blank" rel="noopener">Khalili Jewellery</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var rm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* sticky header condense */
+  var hdr = document.getElementById('hdr'), ticking = false;
+  function onScroll(){
+    if(ticking) return; ticking = true;
+    requestAnimationFrame(function(){
+      hdr.classList.toggle('is-stuck', window.scrollY > 24);
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* mobile nav */
+  var burger = document.getElementById('burger'), mob = document.getElementById('mobnav');
+  function setNav(open){
+    mob.classList.toggle('is-open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  burger.addEventListener('click', function(){ setNav(!mob.classList.contains('is-open')); });
+  mob.addEventListener('click', function(e){ if(e.target.closest('a')) setNav(false); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') setNav(false); });
+  window.addEventListener('resize', function(){ if(window.innerWidth >= 900) setNav(false); });
+
+  /* scroll reveal */
+  var items = [].slice.call(document.querySelectorAll('[data-reveal]'));
+  function showAll(){ items.forEach(function(el){ el.classList.add('in'); }); }
+  if(rm || !('IntersectionObserver' in window)){
+    showAll();
+  }else{
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+    items.forEach(function(el){ io.observe(el); });
+  }
+
+  /* today's hours */
+  try{
+    var d = new Date().getDay();
+    var row = document.querySelector('#hours li[data-day="'+d+'"]');
+    if(row) row.classList.add('today');
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
